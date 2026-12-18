@@ -1,31 +1,26 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "chestelytraswapper",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Chest Elytra Swapper",
+	"description": "Client-side mod to swap between chestplate and elytra with one keybind.",
 	"authors": [
 		"DerexXD"
 	],
 	"contact": {
-		"homepage": "https://www.derekchen.dev/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://www.derekchen.dev/"
 	},
 	"license": "MIT",
-	"icon": "assets/modid/icon.png",
-	"environment": "*",
+	"icon": "assets/chestelytraswapper/icon.png",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.example.ExampleMod"
-		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.derex.chestelytraswapper.client.ChestElytraSwapperClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "chestelytraswapper.client.mixins.json",
 			"environment": "client"
 		}
 	],
